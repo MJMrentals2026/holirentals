@@ -24,4 +24,40 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://holirentals.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://holirentals.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://holirentals.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holirentals.com/blog/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://holirentals.com/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://holirentals.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://holirentals.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holirentals.com/blog/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://holirentals.com/blog/cuanto-gana-piso-turistico-formula-costes/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://holirentals.com/blog/cuanto-gana-piso-turistico-competencia-ejemplo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://holirentals.com/blog/cuanto-gana-piso-turistico-legalidad-faq/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
