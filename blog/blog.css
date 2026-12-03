@@ -1,0 +1,91 @@
+/* Estilos del blog de Holirentals. Extiende el aspecto de las páginas legales. */
+main.art ol { margin: 0 0 16px 22px; }
+main.art ol li { margin-bottom: 8px; color: #ccc; }
+main.art .formula {
+  background: rgba(212,175,55,0.08);
+  border-left: 3px solid #D4AF37;
+  padding: 12px 16px;
+  margin: 0 0 16px;
+  color: #fff;
+  font-weight: 600;
+}
+.crumbs { font-size: 0.92rem; color: #888; margin-bottom: 18px; }
+.crumbs a { color: #888; text-decoration: none; }
+.crumbs a:hover { color: #D4AF37; }
+.draft-note {
+  background: rgba(212,175,55,0.1);
+  border: 1px solid rgba(212,175,55,0.35);
+  color: #d4af37;
+  font-size: 0.9rem;
+  padding: 10px 14px;
+  margin: 0 0 28px;
+}
+.pending {
+  display: inline;
+  background: rgba(212,175,55,0.16);
+  border: 1px dashed #D4AF37;
+  color: #D4AF37;
+  font-weight: 600;
+  font-size: 0.92em;
+  padding: 0 0.4em;
+}
+.hero-blog { padding: 0 0 8px; }
+.hero-blog p { color: #ccc; font-size: 1.05rem; margin-bottom: 0; }
+.grid { display: grid; gap: 20px; padding: 28px 0 8px; }
+.card {
+  background: #141414;
+  border: 1px solid rgba(212,175,55,0.18);
+  padding: 24px 26px;
+}
+.card .cat {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #D4AF37;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.card h2 { font-family: 'Playfair Display', serif; font-size: 1.35rem; margin: 6px 0 10px; font-weight: 600; }
+.card h2 a { color: #D4AF37; text-decoration: none; }
+.card h2 a:hover { color: #fff; }
+.card p { color: #ccc; margin-bottom: 0; }
+.card .more { display: inline-block; margin-top: 14px; font-weight: 600; text-decoration: none; }
+.cta-box {
+  background: #141414;
+  border: 1px solid rgba(212,175,55,0.25);
+  padding: 28px 26px;
+  margin: 36px 0 16px;
+}
+.cta-box h2 { margin-top: 0; }
+.btns { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 0; }
+.btn-o {
+  display: inline-block;
+  padding: 11px 24px;
+  background: transparent;
+  color: #D4AF37;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 3px;
+  border: 1.5px solid #D4AF37;
+}
+.btn-o:hover { background: rgba(212,175,55,0.12); color: #D4AF37; }
+.series { margin: 8px 0 28px; }
+.series p { margin-bottom: 8px; }
+.series ul { margin: 0 0 0 22px; }
+.disclaimer { color: #888; font-size: 0.92rem; font-style: italic; margin-top: 8px; }
+footer.foot .contact-line { margin-top: 6px; }
+footer.foot .contact-line a { color: #888; text-decoration: none; }
+footer.foot .contact-line a:hover { color: #D4AF37; }
+header.top nav { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+header.top nav a[aria-current="page"] { color: #D4AF37; }
+@media (max-width: 600px) {
+  header.top nav { gap: 10px; }
+  header.top nav a { font-size: 14px; }
+  .card { padding: 20px 18px; }
+  .cta-box { padding: 22px 18px; }
+}
+/* Hueco a la derecha en pantallas estrechas para no tapar texto con el botón del aviso del IVA */
+@media (max-width: 900px) {
+  main.art { padding-right: 52px; }
+}
